@@ -1,0 +1,20 @@
+{
+  "name": "caproto",
+  "package": "caproto",
+  "version": "1.0.0",
+  "title": "مكتبة caproto للغة APL",
+  "description": "مكتبة caproto للغة APL. كلمات عربية للغة APL تلف حزمة caproto.",
+  "entry": "caproto_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "caproto"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "caproto"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-caproto"
+}
